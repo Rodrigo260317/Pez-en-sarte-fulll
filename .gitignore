@@ -1,0 +1,22 @@
+# Dependency directories
+**/node_modules/
+**/dist/
+
+# Build outputs
+**/target/
+**/*.class
+**/*.jar
+**/*.war
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
